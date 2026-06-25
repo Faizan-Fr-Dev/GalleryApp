@@ -79,6 +79,6 @@ npm run build
 
 ## ✍️ Author
 
-- **Faizan Butt**
+- **Muhammad Faizan**
 - **GitHub:** [@Faizan-Fr-Dev](https://github.com/Faizan-Fr-Dev)
 - **Email:** [bfaizi877@gmail.com](mailto:bfaizi877@gmail.com)
